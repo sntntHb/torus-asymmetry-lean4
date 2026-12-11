@@ -1,0 +1,28 @@
+{
+  "title": "Asymmetry of 2-Step Transit Probabilities in the Two-Coloured Torus (Lean 4)",
+  "description": "This repository contains a complete, machine-checked pure Lean 4 resolution of the universal upper bound $\\mathcal{P}(T^k) \\subseteq C_k$ for all dimensions $k \\ge 1$ and the complete exact determination $\\mathcal{P}(T^3) = C_3$ for $k = 3$ of the open problem posed by Ron Gray and Robert Johnson in Section 6 of \"A collection of open problems in celebration of Imre Leader's 60th birthday\" (arXiv:2310.18163) and Question 1 of Gray and Johnson (Discrete Mathematics 348, 2025, 114645; arXiv:2307.06054).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2310.18163",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2307.06054",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
