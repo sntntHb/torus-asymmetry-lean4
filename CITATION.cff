@@ -8,3 +8,11 @@ repository-code: "https://github.com/sntntHb/torus-asymmetry-lean4"
 license: MIT
 version: "1.0.0"
 date-released: "2026-12-11"
+doi: "10.5281/zenodo.25076037"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25076037"
+    description: "Zenodo archive for v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25076036"
+    description: "Zenodo concept DOI (all versions)"

@@ -4,6 +4,7 @@
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-Init%20only-brightgreen)](#quick-verification)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Verify Lean 4](https://github.com/sntntHb/torus-asymmetry-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/torus-asymmetry-lean4/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25076037.svg)](https://doi.org/10.5281/zenodo.25076037)
 
 ## Summary
 
